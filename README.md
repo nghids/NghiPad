@@ -1,6 +1,6 @@
 # NghiPad
 
-![NghiPad Assembly](images/assembly.png)
+![NghiPad Assembly](assembly.png)
 
 A custom 3x3 macro pad featuring a rotary encoder, OLED display, and RGB underglow — powered by a Seeed XIAO RP2040. Designed in KiCad with a 3D-printed case.
 
@@ -18,17 +18,17 @@ A custom 3x3 macro pad featuring a rotary encoder, OLED display, and RGB undergl
 
 ### Schematic
 
-![Schematic](images/schematic.png)
+![Schematic](schematic.png)
 
 ### PCB Layout
 
-![PCB Layout](images/pcb-layout.png)
+![PCB Layout](pcb-layout.png)
 
 ### Case Design
 
 | Top Plate | Switch Plate | Base |
 |:-:|:-:|:-:|
-| ![Top](images/case-top.png) | ![Plate](images/switch-plate.png) | ![Base](images/case-bottom.png) |
+| ![Top](case-top.png) | ![Plate](switch-plate.png) | ![Base](case-bottom.png) |
 
 ## Bill of Materials
 
@@ -63,28 +63,3 @@ A custom 3x3 macro pad featuring a rotary encoder, OLED display, and RGB undergl
 ## Firmware
 
 This pad runs [QMK Firmware](https://qmk.fm/). The firmware source lives in:
-
-```
-qmk_firmware/keyboards/nghipad/
-```
-
-Build and flash:
-
-```bash
-make nghipad:default
-make nghipad:default:flash
-```
-
-## Files
-
-| File | Description |
-|------|-------------|
-| `MacroPad.kicad_pro` | KiCad project file |
-| `MacroPad.kicad_sch` | Schematic |
-| `MacroPad.kicad_pcb` | PCB layout |
-| `MacroPad.stl` | 3D-printable case model |
-| `images/` | Project photos and renders |
-
-## License
-
-This project is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
